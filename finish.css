@@ -1,0 +1,22 @@
+
+/* Navigation and reading rhythm */
+html{-webkit-text-size-adjust:100%}
+h1,h2{text-wrap:balance}
+p,li{text-wrap:pretty}
+a.enquire{color:inherit;text-decoration:underline;text-underline-offset:.22em}
+button,a,input,summary{-webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+@media (max-width:720px){input:not([type=range]):not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,1em)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}::view-transition-old(root),::view-transition-new(root){animation:none!important}}
+
+.mk{height:450vh}.ttl h1{font-size:clamp(66px,min(12vw,17vh),174px);letter-spacing:-.035em}
+.ttl{bottom:4vh}.district{font-size:14px;font-weight:600;color:#104e31;letter-spacing:.09em;text-transform:uppercase;margin:0 0 12px}
+.market{margin-top:24px;display:flex;justify-content:center;gap:10px}
+.market a{background:#006433;color:white;display:flex;align-items:center;min-height:48px;font-weight:600;text-decoration:none;padding:0 22px;border-radius:6px}
+.market a+a{background:#ffda52;color:#153023}
+.eye:not(.go) .ttl .market a{pointer-events:auto}
+.mk .go .market a{pointer-events:none}
+.market a:hover{filter:brightness(1.1)}
+.eye:has(.cv:not(.live)) .district{color:white}
+@media(max-width:660px){.market{margin-top:18px;gap:6px}.market a{padding:0 14px;font-size:16px}.district{font-size:12px}.ttl h1{font-size:19vw}}
+.go .ttl{visibility:hidden}.market a{z-index:2}.market a:focus-visible{outline-color:#132d20}.district{font-weight:700}.ttl{background:linear-gradient(transparent,#fff9 48%,#fff0);padding-top:22px}.eye:has(.cv:not(.live)) .ttl{background:none}

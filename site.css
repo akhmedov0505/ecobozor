@@ -85,3 +85,8 @@ aside{position:sticky;top:122px;background:var(--pap);border:2px solid var(--ink
 .yg{columns:2;column-gap:8px;padding:0 8px}.yg figure{margin-bottom:8px}.ad{padding:80px 0 50px}.ad a{grid-template-columns:1fr;gap:6px}.vl .w,.ct .w{grid-template-columns:1fr}.car{grid-column:1;grid-row:auto}.ct form{grid-template-columns:1fr}.go #cg{transform:translateX(230px)}}
 @media(max-width:1000px) and (min-width:761px){.bah ul{grid-template-columns:repeat(3,1fr)}.ov .tt{padding:80px 30px 30px}}
 @media(max-width:370px){.logo svg{display:none}.logo{font-size:23px}.ls{font-size:16px;padding:8px 9px}.mb{padding:6px 9px;font-size:16px}.jr button{min-width:0}}
+/* Media refinements */
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+@media(prefers-reduced-motion:no-preference){a:has(>img),button:has(>img){transition:box-shadow .32s ease}a:has(>img):hover,button:has(>img):hover{box-shadow:0 9px 25px #15162215}}
+ .now img,.now video,.ov img,.bah>img,.mg img,.stk img,.kz img,.sc img,.vt img,.ps img,.dl img,.bk img,.sh img,.yg img,.pl img,.bw button,.bah li img{border-radius:20px;overflow:hidden}.bah li img,.bw button{aspect-ratio:4/3;object-fit:cover}.cv video{filter:brightness(.65)}
+.eye:has(.cv:not(.live)) .ttl h1{color:white;text-shadow:0 4px 26px #00251399}
